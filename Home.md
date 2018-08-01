@@ -1,5 +1,5 @@
 Welcome to the home-temperature-monitor wiki!
 
-[Creating a working raspberry pi zero image][CreateImage] 
-[Configuring sensors][SensorConfig] 
-[Networking][Networking] 
+[Create a working image](Creating-an-image-for-raspberry-pi)
+[Configure network syncing](Configure-Networking)
+[Configuring sensors](Configure-Sensors)
